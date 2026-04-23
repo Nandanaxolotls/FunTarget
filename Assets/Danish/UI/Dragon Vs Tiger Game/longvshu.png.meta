@@ -1,0 +1,464 @@
+fileFormatVersion: 2
+guid: e2b8ac8307207ff429fbfc53a2fc58e7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6084438122948380453
+    second: longvshu_0
+  - first:
+      213: 5604338405810356483
+    second: longvshu_1
+  - first:
+      213: -4918336783613822542
+    second: longvshu_2
+  - first:
+      213: -5399218796422758933
+    second: longvshu_3
+  - first:
+      213: -1888462811170982382
+    second: longvshu_4
+  - first:
+      213: 1670245455187397345
+    second: longvshu_5
+  - first:
+      213: -341201864478007337
+    second: longvshu_6
+  - first:
+      213: 1003044296639101662
+    second: longvshu_7
+  - first:
+      213: -6894603668055106242
+    second: longvshu_8
+  - first:
+      213: -6967051861189118758
+    second: longvshu_9
+  - first:
+      213: -6648402961011916046
+    second: longvshu_10
+  - first:
+      213: 3068520700255406356
+    second: longvshu_11
+  - first:
+      213: 8605447890899141736
+    second: longvshu_12
+  - first:
+      213: 873863679311414315
+    second: longvshu_13
+  - first:
+      213: 6432333474041266542
+    second: longvshu_14
+  - first:
+      213: 5548476886631412167
+    second: longvshu_15
+  - first:
+      213: 5459525970493085632
+    second: longvshu_16
+  - first:
+      213: -2776245438126585961
+    second: longvshu_17
+  - first:
+      213: 4556772619079033035
+    second: longvshu_18
+  - first:
+      213: 1810458790446045522
+    second: longvshu_19
+  - first:
+      213: 5124100829376641888
+    second: longvshu_20
+  - first:
+      213: 8405115612889765888
+    second: longvshu_21
+  - first:
+      213: -5764747815813318132
+    second: longvshu_22
+  - first:
+      213: -8034484380925518712
+    second: longvshu_23
+  - first:
+      213: 1667084282471891784
+    second: longvshu_24
+  - first:
+      213: -4661614711808256280
+    second: longvshu_25
+  - first:
+      213: -7299561421800966064
+    second: longvshu_26
+  - first:
+      213: 6351845146031536917
+    second: longvshu_27
+  - first:
+      213: 2877974603276615142
+    second: longvshu_28
+  - first:
+      213: 4148999170165699994
+    second: longvshu_29
+  - first:
+      213: -5851023521315258155
+    second: longvshu_30
+  - first:
+      213: -805029455339457723
+    second: longvshu_31
+  - first:
+      213: -5750676650216958394
+    second: longvshu_32
+  - first:
+      213: 8629441771104344468
+    second: longvshu_33
+  - first:
+      213: 56571841786336895
+    second: longvshu_34
+  - first:
+      213: 6348349356761708350
+    second: longvshu_35
+  - first:
+      213: 6263766715483332826
+    second: longvshu_36
+  - first:
+      213: 7458153434790916121
+    second: longvshu_37
+  - first:
+      213: 3483239734940518912
+    second: longvshu_38
+  - first:
+      213: -8473623796849406426
+    second: longvshu_39
+  - first:
+      213: 5021483601067614491
+    second: longvshu_40
+  - first:
+      213: 852633755774036603
+    second: longvshu_41
+  - first:
+      213: 288261572920743306
+    second: longvshu_42
+  - first:
+      213: -5623241467234379782
+    second: longvshu_43
+  - first:
+      213: 4729362685277990582
+    second: longvshu_44
+  - first:
+      213: 8919116430249097072
+    second: longvshu_45
+  - first:
+      213: -7361971365740989925
+    second: longvshu_46
+  - first:
+      213: -3611388237892158287
+    second: longvshu_47
+  - first:
+      213: -3149938610278570421
+    second: longvshu_48
+  - first:
+      213: 510226064733192388
+    second: longvshu_49
+  - first:
+      213: 3719215384281041336
+    second: longvshu_50
+  - first:
+      213: 4307847042492403394
+    second: longvshu_51
+  - first:
+      213: -870761209811531641
+    second: longvshu_52
+  - first:
+      213: 3828359159696862259
+    second: longvshu_53
+  - first:
+      213: -5385693547789084216
+    second: longvshu_54
+  - first:
+      213: -7030181982072943486
+    second: longvshu_55
+  - first:
+      213: -7525383807213919768
+    second: longvshu_56
+  - first:
+      213: 6954880712696638403
+    second: longvshu_57
+  - first:
+      213: 7605820188271431927
+    second: longvshu_58
+  - first:
+      213: -871172355252657635
+    second: longvshu_59
+  - first:
+      213: 2691823809281023554
+    second: longvshu_60
+  - first:
+      213: -6212451606246563873
+    second: longvshu_61
+  - first:
+      213: 694472736527615602
+    second: longvshu_62
+  - first:
+      213: 326492612275208830
+    second: longvshu_63
+  - first:
+      213: -5193323590118418625
+    second: longvshu_64
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: longvshu_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 819.2
+        width: 1024
+        height: 204.8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 527ce207c34407450800000000000000
+      internalID: 6084438122948380453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longvshu_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 615.2
+        width: 1024
+        height: 204.8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 301c767461c96cd40800000000000000
+      internalID: 5604338405810356483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longvshu_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 365
+        width: 283
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b9f5f6f0ce8ebbb0800000000000000
+      internalID: -4918336783613822542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longvshu_3
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 190
+        width: 754
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bedfb966c1f1215b0800000000000000
+      internalID: -5399218796422758933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longvshu_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6
+        width: 787
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2163e982415dac5e0800000000000000
+      internalID: -1888462811170982382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      longvshu_0: 6084438122948380453
+      longvshu_1: 5604338405810356483
+      longvshu_2: -4918336783613822542
+      longvshu_3: -5399218796422758933
+      longvshu_4: -1888462811170982382
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

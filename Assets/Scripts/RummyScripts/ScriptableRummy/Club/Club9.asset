@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efefbc4ccca644541a8d2944fd11ca08, type: 3}
+  m_Name: Club9
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardRank: 8
+  cardSuit: 2
+  cardImage: {fileID: 21300000, guid: c748e05bb51e0e34b9cef6db0ee12b65, type: 3}
+  isJoker: 0

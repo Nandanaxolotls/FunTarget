@@ -1,0 +1,759 @@
+fileFormatVersion: 2
+guid: ec2317b9ca12e804ab7021aa5826fb9a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6343607312851182883
+    second: longhudazhan4_paixiao_0
+  - first:
+      213: -905180383350747381
+    second: longhudazhan4_paixiao_1
+  - first:
+      213: -5678903576703983529
+    second: longhudazhan4_paixiao_2
+  - first:
+      213: 688148508452155179
+    second: longhudazhan4_paixiao_3
+  - first:
+      213: 7813098852045411643
+    second: longhudazhan4_paixiao_4
+  - first:
+      213: -4488735796519828935
+    second: longhudazhan4_paixiao_5
+  - first:
+      213: -5128869493980393835
+    second: longhudazhan4_paixiao_6
+  - first:
+      213: 7566931298211933451
+    second: longhudazhan4_paixiao_7
+  - first:
+      213: 2650986024711430353
+    second: longhudazhan4_paixiao_8
+  - first:
+      213: 449339688194069627
+    second: longhudazhan4_paixiao_9
+  - first:
+      213: 1808389705995428689
+    second: longhudazhan4_paixiao_10
+  - first:
+      213: -5870898112714349638
+    second: longhudazhan4_paixiao_11
+  - first:
+      213: -5764202815195353174
+    second: longhudazhan4_paixiao_12
+  - first:
+      213: 5602578132952633451
+    second: longhudazhan4_paixiao_13
+  - first:
+      213: -2544496938398365703
+    second: longhudazhan4_paixiao_14
+  - first:
+      213: -545728682253827610
+    second: longhudazhan4_paixiao_15
+  - first:
+      213: 591120419105244914
+    second: longhudazhan4_paixiao_16
+  - first:
+      213: -4075544384273844413
+    second: longhudazhan4_paixiao_17
+  - first:
+      213: 8586306116816549284
+    second: longhudazhan4_paixiao_18
+  - first:
+      213: -6110891942628119438
+    second: longhudazhan4_paixiao_19
+  - first:
+      213: -2218468670035196729
+    second: longhudazhan4_paixiao_20
+  - first:
+      213: -4528311810931932073
+    second: longhudazhan4_paixiao_21
+  - first:
+      213: -3915382847995566176
+    second: longhudazhan4_paixiao_22
+  - first:
+      213: -8185650383109152210
+    second: longhudazhan4_paixiao_23
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 207
+        width: 49
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dda5fe242caf6f7a0800000000000000
+      internalID: -6343607312851182883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_1
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 206
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0f0ab8bc372073f0800000000000000
+      internalID: -905180383350747381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_2
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 206
+        width: 51
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7502ddcf84b7031b0800000000000000
+      internalID: -5678903576703983529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_3
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 206
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2f61072c6bcc8900800000000000000
+      internalID: 688148508452155179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_4
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 144
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b35dd27a204bd6c60800000000000000
+      internalID: 7813098852045411643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_5
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 144
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9320bdd439ec4b1c0800000000000000
+      internalID: -4488735796519828935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_6
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 145
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59e06ff7e5892d8b0800000000000000
+      internalID: -5128869493980393835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_7
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 145
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0d25b5ace3230960800000000000000
+      internalID: 7566931298211933451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_8
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 145
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d023737eb13ac420800000000000000
+      internalID: 2650986024711430353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_9
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 144
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b74da42d0106c3600800000000000000
+      internalID: 449339688194069627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_10
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 80
+        width: 60
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 153a4593bd0b81910800000000000000
+      internalID: 1808389705995428689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_11
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 3
+        width: 32
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab366279541668ea0800000000000000
+      internalID: -5870898112714349638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_12
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 80
+        width: 75
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaf69f264107100b0800000000000000
+      internalID: -5764202815195353174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_13
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 80
+        width: 75
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b605301d02b50cd40800000000000000
+      internalID: 5602578132952633451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_14
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 80
+        width: 75
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f742be048120bcd0800000000000000
+      internalID: -2544496938398365703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_15
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 80
+        width: 75
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e1c486a7ae2d68f0800000000000000
+      internalID: -545728682253827610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_16
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 80
+        width: 75
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f68f38a3e4143800800000000000000
+      internalID: 591120419105244914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_17
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 3
+        width: 60
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 347f405c9f1c077c0800000000000000
+      internalID: -4075544384273844413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_18
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 3
+        width: 60
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a53d99cbefa82770800000000000000
+      internalID: 8586306116816549284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_19
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 3
+        width: 60
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27caad2b720c13ba0800000000000000
+      internalID: -6110891942628119438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_20
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 3
+        width: 60
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c40831af7a6631e0800000000000000
+      internalID: -2218468670035196729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_21
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 3
+        width: 60
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 754423566643821c0800000000000000
+      internalID: -4528311810931932073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_22
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 3
+        width: 60
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a721995b04c9a9c0800000000000000
+      internalID: -3915382847995566176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: longhudazhan4_paixiao_23
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 3
+        width: 60
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e222d33985ab66e80800000000000000
+      internalID: -8185650383109152210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      longhudazhan4_paixiao_0: -6343607312851182883
+      longhudazhan4_paixiao_1: -905180383350747381
+      longhudazhan4_paixiao_10: 1808389705995428689
+      longhudazhan4_paixiao_11: -5870898112714349638
+      longhudazhan4_paixiao_12: -5764202815195353174
+      longhudazhan4_paixiao_13: 5602578132952633451
+      longhudazhan4_paixiao_14: -2544496938398365703
+      longhudazhan4_paixiao_15: -545728682253827610
+      longhudazhan4_paixiao_16: 591120419105244914
+      longhudazhan4_paixiao_17: -4075544384273844413
+      longhudazhan4_paixiao_18: 8586306116816549284
+      longhudazhan4_paixiao_19: -6110891942628119438
+      longhudazhan4_paixiao_2: -5678903576703983529
+      longhudazhan4_paixiao_20: -2218468670035196729
+      longhudazhan4_paixiao_21: -4528311810931932073
+      longhudazhan4_paixiao_22: -3915382847995566176
+      longhudazhan4_paixiao_23: -8185650383109152210
+      longhudazhan4_paixiao_3: 688148508452155179
+      longhudazhan4_paixiao_4: 7813098852045411643
+      longhudazhan4_paixiao_5: -4488735796519828935
+      longhudazhan4_paixiao_6: -5128869493980393835
+      longhudazhan4_paixiao_7: 7566931298211933451
+      longhudazhan4_paixiao_8: 2650986024711430353
+      longhudazhan4_paixiao_9: 449339688194069627
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
